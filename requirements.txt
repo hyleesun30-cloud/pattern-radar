@@ -1,0 +1,8 @@
+Plaintext
+pandas
+numpy
+yfinance
+finance-datareader
+beautifulsoup4
+lxml
+tzdata
